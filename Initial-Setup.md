@@ -1,4 +1,3 @@
-## Initial Setup
 
 For the basic setup of the project go through the [Readme.md](https://github.com/openMF/mifos-mobile-cn/blob/master/README.md).
 
