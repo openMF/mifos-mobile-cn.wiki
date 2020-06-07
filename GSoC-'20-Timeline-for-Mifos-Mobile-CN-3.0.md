@@ -5,7 +5,7 @@
 * Transfer and Amount Screens
 * Add and List Beneficiaries
 * Notifications UI part
-* Apply for Loan
+* Apply for Loan                                                               
 Implemented a QR code scanner and generator.
 
 June 8 - June 15
